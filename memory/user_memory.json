@@ -1,1 +1,11 @@
-[]
+[
+    {
+        "from_city": "Hyderabad",
+        "to_city": "Chennai",
+        "budget": 50000,
+        "days": 10,
+        "nights": 10,
+        "transport": "train",
+        "extra": ""
+    }
+]

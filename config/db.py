@@ -1,7 +1,7 @@
 from pymongo import MongoClient
 
 # 🔹 Replace YOUR_PASSWORD with your actual Atlas password
-MONGO_URI = "YOUR_MONGO_URI"
+MONGO_URI = "mongodb://localhost:27017/"
 
 client = MongoClient(MONGO_URI)
 

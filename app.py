@@ -300,12 +300,14 @@ def send_pdf():
         if extra_email:
             send_email_with_pdf(extra_email, pdf_file)
         message = "✅ PDF sent successfully to your email!"
-        status  = "success"
+        if extra_email:
+            message = "✅ PDF sent successfully to your email and extra recipient!"
+        status = "success"
     except Exception as e:
-       import logging
-        logging.error(f"Email error: {e}") 
+        import logging
+        logging.error(f"Email error: {e}")
         message = "❌ Error sending email. Please check your connection."
-        status  = "error"
+        status = "error"
     finally:
         if os.path.exists(pdf_file):
             os.remove(pdf_file)

@@ -580,6 +580,5 @@ def send_email_with_pdf(receiver_email, pdf_path):
         smtp.starttls()
         if not SENDER_EMAIL or not SENDER_PASSWORD:
             raise ValueError("Email credentials not set in environment variables")
-
-smtp.login(SENDER_EMAIL, SENDER_PASSWORD)
+        smtp.login(SENDER_EMAIL, SENDER_PASSWORD)
         smtp.send_message(msg)
